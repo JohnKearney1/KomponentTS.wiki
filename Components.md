@@ -1,5 +1,3 @@
-# Components
-
 ## Button
 The button component is used to trigger an action or event when clicked.
 
